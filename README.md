@@ -1,44 +1,32 @@
-# Ayush Suthar.
+# Hi, I'm Ayush Suthar 👋
 
-### Data Analyst | Aspiring Machine Learning Engineer :
+**Data Analyst | Aspiring Machine Learning Engineer**
 
-I am a Bachelor of Computer Applications (BCA) student deeply passionate about extracting actionable business insights from unstructured data and building machine learning models. I have transitioned from Java to Python and am currently focused on Advanced Data Analytics, SQL, and Machine Learning algorithms.
+I'm a Bachelor of Computer Applications (BCA) student interested in turning data into useful insights and building practical machine learning solutions. After starting out with Java, I moved to Python and am now developing my skills in data analytics, SQL, and machine learning.
 
+## Experience
 
----
+- **AI Strategy and Business Intelligence Intern — IBM SkillsBuild (sponsored by CSRBOX)**
+  - Explored business intelligence tools and AI strategy, with a focus on how data supports business decisions.
+- **Full Stack Web Development Intern — E & ICT Academy, IIT Kanpur**
+  - Completed a six-week, project-based internship and built *Florify* with HTML, CSS, JavaScript, Bootstrap, PHP, and MySQL.
+- **Java Development Intern — Oasis Infobyte**
+  - Completed a one-month internship focused on software development and problem-solving.
 
-### Experience & Internships :
+## Skills and learning
 
-* **AI Strategy and Business Intelligence Intern** | *IBM SkillsBuild (Sponsored by CSRBOX)*
-  * Gained hands-on experience with Business Intelligence tools and AI strategy implementation.
-  * Developed a strong understanding of how data drives real-world business logic and corporate decision-making.
+- **Data:** Python, Pandas, NumPy, scikit-learn, data cleaning, missing-value imputation, and exploratory data analysis
+- **Development:** Java, SQL, HTML, CSS, JavaScript, PHP, and MySQL
+- **Foundations:** Object-oriented programming, exception handling, Git, and GitHub
+- **Currently learning:** SQL and deploying machine learning models through web applications
 
-* **Full Stack Web Development Intern** | *E & ICT Academy, IIT Kanpur*
-  * Completed a 6-week project-based internship ("Florify"). Tech stack: HTML5, CSS3, JS, Bootstrap, PHP, MySQL.
+## Projects
 
-* **Java Development Intern** | *Oasis Infobyte*
-  * Completed a 1-month internship gaining practical software development and logic-building experience.
+I'm documenting my Python and data science practice in [Python-For-Data-Science](https://github.com/aayushmanz/Python-For-Data-Science).
 
----
+![Ayush's GitHub stats](https://github-readme-stats.vercel.app/api?username=aayushmanz&show_icons=true&theme=transparent&hide_border=true)
 
-### Technical Skills & Current Focus :
+## Connect
 
-* **Data Science & Analytics:** Python, Pandas, NumPy, Scikit-Learn.
-* **Hands-on Expertise:** Advanced Data Cleaning, mathematical imputation for missing values, and conducting deep-dive Exploratory Data Analysis (EDA) to identify business-critical outliers in real-world datasets.
-* **Core Concepts:** Object-Oriented Programming (OOP), Exception Handling, and Version Control (Git/GitHub).
-* **Current Sprint:** Expanding data architecture skills with SQL and preparing to deploy ML models via web applications.
-
----
-
-### Projects & Progress :
-
-* Documenting my daily logic building and data science progress in my `Python-For-Data-Science` repository.
-
-![Ayush's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aayushmanz&show_icons=true&theme=transparent&hide_border=true)
-
----
-
-### Contact & Links 
-
-* **LinkedIn:** [linkedin.com/in/aayushmanz](https://www.linkedin.com/in/aayushmanz)
-* **Kaggle:** [kaggle.com/aayushmanz](https://www.kaggle.com/aayushmanz)
+- [LinkedIn](https://www.linkedin.com/in/aayushmanz)
+- [Kaggle](https://www.kaggle.com/aayushmanz)
