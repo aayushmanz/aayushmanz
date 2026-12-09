@@ -1,4 +1,4 @@
-# Hi, I'm Ayush Suthar 
+# I'm Ayush Suthar 
 
 **Data Analyst | Aspiring Machine Learning Engineer**
 
